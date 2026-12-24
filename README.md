@@ -48,7 +48,7 @@ A browser extension for translating **Twine** interactive fiction games on the f
 Copyright (c) 2026 **VesTank**. See the [LICENSE](LICENSE) file for full details.
 
 You are free to use, copy, modify, and distribute this software, provided that you:
-* Clearly credit **VesTank** and include a link to the [original repository]([ССЫЛКА_НА_РЕПОЗИТОРИЙ]) in your README or project description.
+* Clearly credit **VesTank** and include a link to the [original repository]([https://github.com/VesTank/twinetranslator]) in your README or project description.
 * Keep the original copyright notice in the source files.
 * Do not present the work as your own or imply endorsement by the original author.
 
@@ -100,6 +100,6 @@ You are free to use, copy, modify, and distribute this software, provided that y
 Copyright (c) 2026 **VesTank**. Полный текст доступен в файле [LICENSE](LICENSE).
 
 Вы можете свободно использовать, копировать, изменять и распространять данное программное обеспечение при соблюдении следующих условий:
-* Обязательное указание авторства **VesTank** и ссылки на [оригинальный репозиторий]([ССЫЛКА_НА_РЕПОЗИТОРИЙ]) в README или описании вашего проекта.
+* Обязательное указание авторства **VesTank** и ссылки на [оригинальный репозиторий]([https://github.com/VesTank/twinetranslator]) в README или описании вашего проекта.
 * Сохранение оригинального уведомления об авторских правах в исходных файлах.
 * Запрет на выдачу проекта (или его частей) за свою собственную разработку, а также на любые намеки на официальное одобрение вашей версии автором.

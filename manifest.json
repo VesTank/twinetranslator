@@ -4,7 +4,7 @@
   "version": "1.0",
   "description": "Translate Twine interactive fiction games on the fly using Google AI Studio, OpenRouter, Groq, or local Ollama models.",
   "author": "VesTank",
-  "homepage_url": "https://github.com",
+  "homepage_url": "https://github.com/VesTank/twinetranslator",
   "icons": {
     "16": "icon.png",
     "48": "icon.png",
