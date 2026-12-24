@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "Twine Translator",
+  "version": "1.0",
+  "description": "Translate Twine interactive fiction games on the fly using Google AI Studio, OpenRouter, Groq, or local Ollama models.",
+  "author": "VesTank",
+  "homepage_url": "https://github.com",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "http://localhost/*",
+    "http://127.0.0.1/*",
+    "https://generativelanguage.googleapis.com/*",
+    "https://api.groq.com/*",
+    "https://openrouter.ai/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Twine Translator (Alt+T)"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "file:///*",
+        "http://localhost/*",
+        "http://127.0.0.1/*",
+        "https://*.itch.io/*",
+        "https://*.hwcdn.net/*",
+        "https://*.neocities.org/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "all_frames": true
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "twine-translator@vestank"
+    }
+  }
+}
